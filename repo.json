@@ -1,0 +1,73 @@
+[
+{
+"commits": 682,
+"captures": 1286,
+"latest_capture": "1931-character-static.png",
+"last_commit_date": "2026-12-03",
+"last_commit": "Port every shader to Slang after the s&box Borealis update (the ground was gone)",
+"generated": "2026-12-03",
+"head": "9e60b232",
+"recent": [
+{
+"hash": "9e60b232",
+"date": "2026-12-03",
+"subject": "Port every shader to Slang after the s&box Borealis update (the ground was gone)"
+},
+{
+"hash": "10677282",
+"date": "2026-12-03",
+"subject": "Commit the first-person tool arm and the other tools' uncommitted work"
+},
+{
+"hash": "692a4b39",
+"date": "2026-12-01",
+"subject": "Keep the bag's slots square and lift the screen's type a step"
+},
+{
+"hash": "926c04a8",
+"date": "2026-12-01",
+"subject": "Rebuild the Tab screen on the reference's own frame and scale"
+},
+{
+"hash": "904ce968",
+"date": "2026-12-01",
+"subject": "Redraw the Tab screen in the reference's own frame"
+},
+{
+"hash": "b01cce48",
+"date": "2026-12-01",
+"subject": "Fit the restyled Tab screen inside its frame"
+},
+{
+"hash": "a51637f7",
+"date": "2026-12-01",
+"subject": "Restyle the Tab screen to the owner's reference"
+},
+{
+"hash": "2fec5357",
+"date": "2026-12-01",
+"subject": "Own the profession key check in the save rule"
+},
+{
+"hash": "f96a07c8",
+"date": "2026-12-01",
+"subject": "Re-shoot the creator's Look capture and add the live Attributes page"
+},
+{
+"hash": "7385dc93",
+"date": "2026-12-01",
+"subject": "Make the pre-profession save rule explicit and tested"
+},
+{
+"hash": "90fee84a",
+"date": "2026-12-01",
+"subject": "Correct the README's creator tab description"
+},
+{
+"hash": "12edfbf5",
+"date": "2026-12-01",
+"subject": "Record what the creator tab check covered"
+}
+]
+}
+]

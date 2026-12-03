@@ -1,0 +1,132 @@
+[
+{
+"slice": "1",
+"n": 1,
+"title": "The week-one island in s&box"
+},
+{
+"slice": "2",
+"n": 2,
+"title": "Real models"
+},
+{
+"slice": "3",
+"n": 3,
+"title": "Gathering into the inventory"
+},
+{
+"slice": "4",
+"n": 4,
+"title": "The HUD and the crafting menu"
+},
+{
+"slice": "5",
+"n": 5,
+"title": "Building"
+},
+{
+"slice": "6",
+"n": 6,
+"title": "Stations and chests"
+},
+{
+"slice": "7",
+"n": 7,
+"title": "The hinged door, damage and repair"
+},
+{
+"slice": "8",
+"n": 8,
+"title": "Saving"
+},
+{
+"slice": "9",
+"n": 9,
+"title": "Unity's free-pose snap pieces"
+},
+{
+"slice": "10",
+"n": 10,
+"title": "The chisel"
+},
+{
+"slice": "11",
+"n": 11,
+"title": "The day/night clock, vitals and forage"
+},
+{
+"slice": "12",
+"n": 12,
+"title": "The ground and the sea"
+},
+{
+"slice": "13",
+"n": 13,
+"title": "The trees and the meadow"
+},
+{
+"slice": "14",
+"n": 14,
+"title": "Our own character, the tool in hand and first person"
+},
+{
+"slice": "15",
+"n": 15,
+"title": "The framework"
+},
+{
+"slice": "16",
+"n": 16,
+"title": "Raids, sieges and the fight"
+},
+{
+"slice": "17",
+"n": 17,
+"title": "The watchtower and the shrine"
+},
+{
+"slice": "17b",
+"n": 17,
+"title": "Tool icons"
+},
+{
+"slice": "18",
+"n": 18,
+"title": "Inland water and drowning"
+},
+{
+"slice": "19",
+"n": 19,
+"title": "The menus, save slots and settings"
+},
+{
+"slice": "20",
+"n": 20,
+"title": "Sound"
+},
+{
+"slice": "21",
+"n": 21,
+"title": "Backpack drag-and-drop"
+},
+{
+"slice": "22",
+"n": 22,
+"title": "Exploration and the last HUD pieces"
+},
+{
+"slice": "23",
+"n": 23,
+"title": "The rest of the building kit"
+},
+{
+"slice": "24",
+"n": 24,
+"title": "The rest of Unity's art"
+},
+{
+"slice": "25",
+"n": 25,
+"title": "Beds and sleep"
+}
+]

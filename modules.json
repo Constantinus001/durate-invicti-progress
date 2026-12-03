@@ -1,0 +1,218 @@
+[
+{
+"id": "sys:beacons",
+"name": "Beacons",
+"status": "Partial",
+"gdd": "12A",
+"stage": "13",
+"file": "BeaconSystem.cs",
+"summary": "The Pharos chain: every ruined watchtower site is a beacon."
+},
+{
+"id": "sys:book",
+"name": "Book",
+"status": "Partial",
+"gdd": "19A",
+"stage": "13",
+"file": "BookSystem.cs",
+"summary": "The crew's book (planet only, 27 Nov 2026, branch design/keepers-ember): the Itinerarium quest log (road, rumour, work, request kinds; steps counted from bus ev"
+},
+{
+"id": "sys:chart",
+"name": "Chart",
+"status": "Partial",
+"gdd": "12A",
+"stage": "13",
+"file": "ChartSystem.cs",
+"summary": "The crew's chart on the planet (M): a grid of revealed 240 m cells over the whole planet, charted within 350 m of wherever you go, a kilometre round each lit be"
+},
+{
+"id": "sys:combat",
+"name": "Combat",
+"status": "Partial",
+"gdd": "9",
+"stage": "5",
+"file": "CombatContracts.cs",
+"summary": "IDamageable, DamageInfo, Faction, no friendly fire, kill → EnemyKilledEvent."
+},
+{
+"id": "sys:crew",
+"name": "Crew",
+"status": "Partial",
+"gdd": "15",
+"stage": "8",
+"file": "SocietySystems.cs",
+"summary": "Recruit record from 15.3, 12 roles, per-base cap, larder work rate."
+},
+{
+"id": "sys:dungeons",
+"name": "Dungeons",
+"status": "Partial",
+"gdd": "11",
+"stage": "10",
+"file": "AdventureSystems.cs",
+"summary": "Cleared/looted/engaged state, Forged Seal count, fortress unlock at 2 seals."
+},
+{
+"id": "sys:equipment",
+"name": "Equipment",
+"status": "Partial",
+"gdd": "16.4",
+"stage": "6",
+"file": "EquipmentSystem.cs",
+"summary": "Nine slots per player (head, neck, chest, hands, legs, feet, two rings, off hand for a shield or cloak), host-owned and per player (save v2)."
+},
+{
+"id": "sys:era",
+"name": "Era",
+"status": "Partial",
+"gdd": "20",
+"stage": "11",
+"file": "EraSystem.cs",
+"summary": "Gate = boss + rare resources + milestone; advances era and sets XP multiplier."
+},
+{
+"id": "sys:exploration",
+"name": "Exploration",
+"status": "Partial",
+"gdd": "12",
+"stage": "9",
+"file": "AdventureSystems.cs",
+"summary": "Shared sea chart (revealed 64 m cells), POI first-visit discovery"
+},
+{
+"id": "sys:farming",
+"name": "Farming",
+"status": "Partial",
+"gdd": "7",
+"stage": "6",
+"file": "FarmingSystem.cs",
+"summary": "Plots grow in in-game days while watered, stall when dry, harvest resets."
+},
+{
+"id": "sys:kingdom",
+"name": "Kingdom",
+"status": "Partial",
+"gdd": "15A",
+"stage": "12A",
+"file": "SocietySystems.cs",
+"summary": "Found realm, 6-settlement cap, tier from piece count, hourly taxes − upkeep, steward 75% rule"
+},
+{
+"id": "sys:mods",
+"name": "Mods",
+"status": "Partial",
+"gdd": "26",
+"stage": "13",
+"file": "PlatformSystems.cs",
+"summary": "New: every folder is a module with a module.json, and the base game is the core module."
+},
+{
+"id": "sys:mounts",
+"name": "Mounts",
+"status": "Partial",
+"gdd": "14A",
+"stage": "13",
+"file": "AdventureSystems.cs",
+"summary": "New: the five Late Antiquity animals with 14A.2 speed/carry/price, taming by three calm approaches, slope and mud caps (refuses above 35°), hay and water per da"
+},
+{
+"id": "sys:network",
+"name": "Network",
+"status": "Partial",
+"gdd": "24",
+"stage": "3",
+"file": "PlatformSystems.cs",
+"summary": "Host-authoritative co-op over s&box lobbies (SboxTransport, Code/IslandNet.cs): requests, replicated events, the join snapshot, module authority and state strea"
+},
+{
+"id": "sys:objectives",
+"name": "Objectives",
+"status": "Partial",
+"gdd": "1",
+"stage": "1",
+"file": "ObjectivesSystem.cs",
+"summary": "The first-hour guide: an ordered chain of goals from each pack's objectives.json (gather, craft, build, kill, dawn, purge, poi, level), counted from bus events,"
+},
+{
+"id": "sys:pacing",
+"name": "Pacing",
+"status": "Partial",
+"gdd": "23",
+"stage": "13",
+"file": "PlatformSystems.cs",
+"summary": "Play-time clock, records first time of each milestone for comparison with 23.1"
+},
+{
+"id": "sys:planet",
+"name": "Planet",
+"status": "Partial",
+"gdd": "5B",
+"stage": "1A",
+"file": "WorldSystems.cs",
+"summary": "s&box (Release 1 week 6): the island sits on a planet cell, and Attach keeps the solved 60/40 sea, the surface chart and the island anchor; the cube-sphere seam"
+},
+{
+"id": "sys:power",
+"name": "Power",
+"status": "Partial",
+"gdd": "21",
+"stage": "13",
+"file": "PowerSystem.cs",
+"summary": "One-circuit balance, brown-out comfort → lighting → stations → defenses, battery bank."
+},
+{
+"id": "sys:progression",
+"name": "Progression",
+"status": "Partial",
+"gdd": "16",
+"stage": "6",
+"file": "ProgressionSystem.cs",
+"summary": "XP table from 17.8 via events; a rising curve (300 + 40 per level, tunable)"
+},
+{
+"id": "sys:roleplay",
+"name": "Roleplay",
+"status": "Partial",
+"gdd": "28",
+"stage": "13",
+"file": "PlatformSystems.cs",
+"summary": "New: the twelve-emote wheel with held poses, identity and the inspect card, deed-earned titles, /me action lines, host-validated signs behind a host-supplied fi"
+},
+{
+"id": "sys:threat",
+"name": "Threat",
+"status": "Partial",
+"gdd": "10",
+"stage": "5",
+"file": "ThreatSystem.cs",
+"summary": "Purge meter filled by pieces/crafts/dungeons/milestones, 2-4 waves; owns the standard raid clock (see below)"
+},
+{
+"id": "sys:time",
+"name": "Time",
+"status": "Partial",
+"gdd": "5",
+"stage": "3",
+"file": "TimeSystem.cs",
+"summary": "15 + 15 min cycle, dawn/dusk events, local night by longitude, majority sleep skips to the bed's dawn."
+},
+{
+"id": "sys:vessels",
+"name": "Vessels",
+"status": "Partial",
+"gdd": "14",
+"stage": "8",
+"file": "AdventureSystems.cs",
+"summary": "Sea trial: hull, helm, propulsion, 25% buoyancy reserve."
+},
+{
+"id": "sys:water",
+"name": "Water",
+"status": "Partial",
+"gdd": "5A",
+"stage": "7",
+"file": "WorldSystems.cs",
+"summary": "Under-sea test, 45 s breath, 8 HP/s drowning, 3 s recovery."
+}
+]
