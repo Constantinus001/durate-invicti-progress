@@ -820,9 +820,9 @@
 "day": "Wed",
 "date": "2027-02-17",
 "days": 1,
-"task": "Cargo holds and ship storage; flooding and sinking (§14.8) (4 Dec: holds with cargo, breaches, compartments, pump, bucket, patching, wrecks; tested engine-free and compile-checked; editor 4 Dec: holds, settling, flooding, the wreck and its save/reload seen; a holed starter sloop never sank on her own, her reserve (about 1,050%) is a balance call for the owner, so left open)",
+"task": "Cargo holds and ship storage; flooding and sinking (§14.8) (4 Dec: holds with cargo, breaches, compartments, pump, bucket, patching, wrecks; tested engine-free; editor 4 Dec: a starter sloop with two chests of stone (2,400 kg) floats unholed, holed she keeps her water through a save/reload and sinks on her own over 179 s into a wreck that keeps its cargo (captures 2555-2558), after sealing pieces stopped counting their whole box as buoyancy (owner: \"Yes, make it sink\"))",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w12-thu",

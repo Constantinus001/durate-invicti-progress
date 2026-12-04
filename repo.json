@@ -1,13 +1,18 @@
 [
 {
-"commits": 826,
+"commits": 827,
 "captures": 1448,
 "latest_capture": "2558-sinking-wreck.png",
 "last_commit_date": "2026-12-04",
-"last_commit": "Track the Quaternius licence meta and ignore Python bytecode",
+"last_commit": "Make a holed, laden ship sink: sealing pieces float on their wood only",
 "generated": "2026-12-04",
-"head": "ed843bc8",
+"head": "e9b236c9",
 "recent": [
+{
+"hash": "e9b236c9",
+"date": "2026-12-04",
+"subject": "Make a holed, laden ship sink: sealing pieces float on their wood only"
+},
 {
 "hash": "ed843bc8",
 "date": "2026-12-04",
@@ -62,11 +67,6 @@
 "hash": "52996bf0",
 "date": "2026-12-04",
 "subject": "Merge origin/main into the week 15 branch, retinue save now v22"
-},
-{
-"hash": "6e7d3554",
-"date": "2026-12-04",
-"subject": "Verify week 16's enemies in the editor and tick Monday to Thursday"
 }
 ]
 }
