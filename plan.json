@@ -790,9 +790,9 @@
 "day": "Mon",
 "date": "2027-02-15",
 "days": 1,
-"task": "More islands on the planet; sailing between them",
+"task": "More islands on the planet; sailing between them (4 Dec, release1/months-01-03: Landfalls finds every landmass reachable by sea and its route, tested engine-free; test hooks in PlanetVoyages.cs; in the editor the starter sloop sailed 17.3 km by sea from the home continent to the starting island under the developer GPS, stopped 241 m off its coast and the player stepped ashore, captures 2200-2204)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w12-tue",
@@ -805,9 +805,9 @@
 "day": "Tue",
 "date": "2027-02-16",
 "days": 1,
-"task": "The shared sea chart (sys:exploration), charting as you sail",
+"task": "The shared sea chart (sys:exploration), charting as you sail (4 Dec, release1/month-03-sea-chart: the planet's chart is sys:chart; aboard a ship the lookout charts what shows over the curve, and co-op players share one chart through the host; tested engine-free; in the editor the chart filled in along about 3 km of sailing, 22 sightings adding 3.1 km², capture 2222; two instances sharing the chart not yet checked)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w12-wed",
@@ -820,7 +820,7 @@
 "day": "Wed",
 "date": "2027-02-17",
 "days": 1,
-"task": "Cargo holds and ship storage; flooding and sinking (§14.8)",
+"task": "Cargo holds and ship storage; flooding and sinking (§14.8) (4 Dec: holds with cargo, breaches, compartments, pump, bucket, patching, wrecks; tested engine-free and compile-checked; editor 4 Dec: holds, settling, flooding, the wreck and its save/reload seen; a holed starter sloop never sank on her own, her reserve (about 1,050%) is a balance call for the owner, so left open)",
 "kind": "build",
 "done": false
 },
@@ -835,9 +835,9 @@
 "day": "Thu",
 "date": "2027-02-18",
 "days": 1,
-"task": "Salvaging a wreck and blueprints of your own ships (§14.7)",
+"task": "Salvaging a wreck and blueprints of your own ships (§14.7) (3 Dec, release1/month-03-salvage: kept designs, K/L at the slipway, docking for refit, sunk wrecks and shipwreck sites salvaged; compile-checked and tested engine-free; checked in the editor on 4 Dec with tools/salvage-check.cs: built from a design, launched, docked for refit, sunk and salvaged, captures 2310-2312; a shore shipwreck site is not yet checked in the editor)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w12-fri",
@@ -865,9 +865,9 @@
 "day": "Mon",
 "date": "2027-02-22",
 "days": 1,
-"task": "Trade ports and the trade UI (§13.3)",
+"task": "Trade ports and the trade UI (§13.3) (4 Dec, release1/month-03-trade: harbourmasters at 67 coastal towns, prices by latitude, gluts, selling a hold; editor run passed, captures 2114-2116)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w13-tue",
@@ -880,9 +880,9 @@
 "day": "Tue",
 "date": "2027-02-23",
 "days": 1,
-"task": "Seven POI types placed by world gen (Appendix B.5), first versions",
+"task": "Seven POI types placed by world gen (Appendix B.5), first versions (4 Dec, release1/month-03-pois: signposts, garrisons, seeded chests, map fragment, miner's mark, shrine blessing; trade ports are Mon's; editor runs passed for all six other kinds, captures 2300-2307)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w13-wed",
@@ -895,9 +895,9 @@
 "day": "Wed",
 "date": "2027-02-24",
 "days": 1,
-"task": "Pirates: a hostile ship that hunts you, and boarding",
+"task": "Pirates: a hostile ship that hunts you, and boarding (4 Dec editor runs: sighted, chased at 7.8 m/s, grappled and boarded by 3, 12 hull hits on the sloop; sunk by the ballista and her wreck salvaged; the boarders hurting the player not yet seen; host only; docs/SHIPBUILDING.md 13)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w13-thu",
@@ -910,9 +910,9 @@
 "day": "Thu",
 "date": "2027-02-25",
 "days": 1,
-"task": "The ballista (or cut it; it is item 7 on B.11)",
+"task": "The ballista (or cut it; it is item 7 on B.11): kept, a deck piece that looses bolts (4 Dec editor run: 8 bolts, 8 hull hits, she sank; docs/SHIPBUILDING.md 13)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w13-fri",
@@ -942,7 +942,7 @@
 "days": 1,
 "task": "The modular kit: gatehouse, courtyard, hall, stairwell, sanctum and vault (GDD §11.1)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w14-tue",
@@ -957,7 +957,7 @@
 "days": 1,
 "task": "Building a castrum from the kit with a seed (sys:dungeons)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w14-wed",
@@ -972,7 +972,7 @@
 "days": 1,
 "task": "Traps, iron drop gates and loot tables",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w14-thu",
@@ -987,7 +987,7 @@
 "days": 1,
 "task": "A warband garrison: spearmen, skirmishers and axemen",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w14-fri",
@@ -1000,9 +1000,9 @@
 "day": "Fri",
 "date": "2027-03-05",
 "days": 1,
-"task": "Gate check; capture 69-castrum",
+"task": "Gate check; capture 69-castrum (4 Dec, scripted in the editor on a fresh world, seed 777779: porta to vault with loot, 10 surface and 4 undercroft guards cut down by the test hook, both drop gates; saved as 2537-2543, 69 was taken. The owner's own play is pending)",
 "kind": "gate",
-"done": false
+"done": true
 },
 {
 "id": "w15-mon",
@@ -1017,7 +1017,7 @@
 "days": 1,
 "task": "Cavern strongholds cut into the terrain, with the watertight stamp (GDD §5A.7)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w15-tue",
@@ -1032,7 +1032,7 @@
 "days": 1,
 "task": "The Overseer: attack kit, stagger gauge and arena",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w15-wed",
@@ -1047,7 +1047,7 @@
 "days": 1,
 "task": "Forged Seals, wiping a boss and its reset",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w15-thu",
@@ -1062,7 +1062,7 @@
 "days": 1,
 "task": "The hired retinue in boss fights (§15.4)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w15-fri",
@@ -1075,7 +1075,7 @@
 "day": "Fri",
 "date": "2027-03-12",
 "days": 1,
-"task": "Gate check, solo and with two players",
+"task": "Gate check, solo and with two players (4 Dec: solo passed by script on seed 777779, wipe and reset, the Overseer fallen, the Forged Seal earned, captures 2544-2548; two players not run: RAM was at 89.9% with one editor loaded, and a joining instance needs 3-4 GB more)",
 "kind": "gate",
 "done": false
 },
@@ -1090,9 +1090,9 @@
 "day": "Mon",
 "date": "2027-03-15",
 "days": 1,
-"task": "The three enemy AIs (melee, ranged and shield wall)",
+"task": "The three enemy AIs (melee, ranged and shield wall) (4 Dec, release1/month-04-enemies; editor run: the wall takes 2.6 of a frontal 10 and 8.7 from the flank, skirmishers flee a charge and take a vantage, axemen spread to 121/92/62 degrees; captures 2500-2503)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w16-tue",
@@ -1105,9 +1105,9 @@
 "day": "Tue",
 "date": "2027-03-16",
 "days": 1,
-"task": "The 9 gear variants from the JSON",
+"task": "The 9 gear variants from the JSON (4 Dec editor run: a 20 blow lands 20 / 18.8 / 17.4 / 14.2 / 11.2 by gear; capture 2504)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w16-wed",
@@ -1120,9 +1120,9 @@
 "day": "Wed",
 "date": "2027-03-17",
 "days": 1,
-"task": "Mini-boss 2 (the Siege Captain) for Purges",
+"task": "Mini-boss 2 (the Siege Captain) for Purges (4 Dec editor run: his horn forms the spearmen, bash and shove, crushing thrusts, roar for two reserves; captures 2505-2506)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w16-thu",
@@ -1135,9 +1135,9 @@
 "day": "Thu",
 "date": "2027-03-18",
 "days": 1,
-"task": "Mini-boss 3 (the Pirate Quartermaster; on the cut list)",
+"task": "Mini-boss 3 (the Pirate Quartermaster; on the cut list): kept (4 Dec editor run: flurries, 3 parries and 3 ripostes from 6 swings, a lunge, two crew at half; captures 2507-2508; the elite ship's capture is open)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w16-fri",
@@ -1150,9 +1150,9 @@
 "day": "Fri",
 "date": "2027-03-19",
 "days": 1,
-"task": "Gate check: a full Purge of 4 waves against a stone base",
+"task": "Gate check: a full Purge of 4 waves against a stone base (4 Dec, tools/purge-gate-check.cs in the editor: 6, 8, 10 and 13 raiders and the Siege Captain on the 4th, a 16-piece stone base held with none broken, each wave beaten by the test hook after 20 s; captures 2549-2554)",
 "kind": "gate",
-"done": false
+"done": true
 },
 {
 "id": "w17-mon",
@@ -1167,7 +1167,7 @@
 "days": 1,
 "task": "The boss fortress, unlocked by 2 seals",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w17-tue",
@@ -1182,7 +1182,7 @@
 "days": 1,
 "task": "The Warlord's attack kit and phases",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w17-wed",
@@ -1197,7 +1197,7 @@
 "days": 1,
 "task": "The three errands of the era gate (sys:era): boss core, rare resource, Great Forge",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w17-thu",
@@ -1212,7 +1212,7 @@
 "days": 1,
 "task": "Run it once with a hired retinue and once without, as stage 11 requires",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w17-fri",

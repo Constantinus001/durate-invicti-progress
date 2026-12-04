@@ -1,72 +1,72 @@
 [
 {
-"commits": 682,
-"captures": 1286,
-"latest_capture": "1931-character-static.png",
-"last_commit_date": "2026-12-03",
-"last_commit": "Port every shader to Slang after the s&box Borealis update (the ground was gone)",
-"generated": "2026-12-03",
-"head": "9e60b232",
+"commits": 826,
+"captures": 1448,
+"latest_capture": "2558-sinking-wreck.png",
+"last_commit_date": "2026-12-04",
+"last_commit": "Track the Quaternius licence meta and ignore Python bytecode",
+"generated": "2026-12-04",
+"head": "ed843bc8",
 "recent": [
 {
-"hash": "9e60b232",
-"date": "2026-12-03",
-"subject": "Port every shader to Slang after the s&box Borealis update (the ground was gone)"
+"hash": "ed843bc8",
+"date": "2026-12-04",
+"subject": "Track the Quaternius licence meta and ignore Python bytecode"
 },
 {
-"hash": "10677282",
-"date": "2026-12-03",
-"subject": "Commit the first-person tool arm and the other tools' uncommitted work"
+"hash": "9fec8ba3",
+"date": "2026-12-04",
+"subject": "Run the month 4 Friday gates and tick weeks 14 and 16"
 },
 {
-"hash": "692a4b39",
-"date": "2026-12-01",
-"subject": "Keep the bag's slots square and lift the screen's type a step"
+"hash": "37cc340c",
+"date": "2026-12-04",
+"subject": "Merge remote-tracking branch 'origin/release1/month-04' into release1/month-04-castrum"
 },
 {
-"hash": "926c04a8",
-"date": "2026-12-01",
-"subject": "Rebuild the Tab screen on the reference's own frame and scale"
+"hash": "fac6bcbc",
+"date": "2026-12-04",
+"subject": "Verify the castrum walk in the editor and tick week 14 Mon-Thu"
 },
 {
-"hash": "904ce968",
-"date": "2026-12-01",
-"subject": "Redraw the Tab screen in the reference's own frame"
+"hash": "4890016e",
+"date": "2026-12-04",
+"subject": "Verify Hrodric and the era gate in the editor and tick week 17 Mon-Thu"
 },
 {
-"hash": "b01cce48",
-"date": "2026-12-01",
-"subject": "Fit the restyled Tab screen inside its frame"
+"hash": "c5bff069",
+"date": "2026-12-04",
+"subject": "Merge remote-tracking branch 'origin/release1/month-04' into release1/month-04-castrum"
 },
 {
-"hash": "a51637f7",
-"date": "2026-12-01",
-"subject": "Restyle the Tab screen to the owner's reference"
+"hash": "258d9713",
+"date": "2026-12-04",
+"subject": "Merge remote-tracking branch 'origin/release1/month-04' into release1/month-04-overseer"
 },
 {
-"hash": "2fec5357",
-"date": "2026-12-01",
-"subject": "Own the profession key check in the save rule"
+"hash": "b91970ee",
+"date": "2026-12-04",
+"subject": "Fix two week 15 bugs found in the editor run and tick Mon-Thu"
 },
 {
-"hash": "f96a07c8",
-"date": "2026-12-01",
-"subject": "Re-shoot the creator's Look capture and add the live Attributes page"
+"hash": "856fd1eb",
+"date": "2026-12-04",
+"subject": "Drop a doubled blank line from the slice log after the month-04 merge"
 },
 {
-"hash": "7385dc93",
-"date": "2026-12-01",
-"subject": "Make the pre-profession save rule explicit and tested"
+"hash": "736cad8b",
+"date": "2026-12-04",
+"subject": "Merge release1/month-04 into the week 16 enemies branch"
 },
 {
-"hash": "90fee84a",
-"date": "2026-12-01",
-"subject": "Correct the README's creator tab description"
+"hash": "52996bf0",
+"date": "2026-12-04",
+"subject": "Merge origin/main into the week 15 branch, retinue save now v22"
 },
 {
-"hash": "12edfbf5",
-"date": "2026-12-01",
-"subject": "Record what the creator tab check covered"
+"hash": "6e7d3554",
+"date": "2026-12-04",
+"subject": "Verify week 16's enemies in the editor and tick Monday to Thursday"
 }
 ]
 }

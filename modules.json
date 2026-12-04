@@ -69,7 +69,7 @@
 "gdd": "20",
 "stage": "11",
 "file": "EraSystem.cs",
-"summary": "Gate = boss + rare resources + milestone; advances era and sets XP multiplier."
+"summary": "Gate = three errands in any order (GDD 23; week 17 Wednesday, 4 Dec 2026): the boss, the rare resource handed over at the milestone (Deliver), and the milestone"
 },
 {
 "id": "sys:exploration",
@@ -78,7 +78,7 @@
 "gdd": "12",
 "stage": "9",
 "file": "AdventureSystems.cs",
-"summary": "Shared sea chart (revealed 64 m cells), POI first-visit discovery"
+"summary": "POI first-visit discovery."
 },
 {
 "id": "sys:farming",
@@ -150,7 +150,7 @@
 "gdd": "5B",
 "stage": "1A",
 "file": "WorldSystems.cs",
-"summary": "s&box (Release 1 week 6): the island sits on a planet cell, and Attach keeps the solved 60/40 sea, the surface chart and the island anchor; the cube-sphere seam"
+"summary": "s&box (Release 1 week 6): the island sits on a planet cell, and Attach keeps the solved 60/40 sea, the surface chart and the island anchor; since 1 Dec 2026 the"
 },
 {
 "id": "sys:power",
