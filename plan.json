@@ -145,9 +145,9 @@
 "day": "Fri",
 "date": "2026-12-11",
 "days": 1,
-"task": "Gate check: a 45-min co-op session with a friend over Steam",
+"task": "Gate check: a 45-min co-op session with a friend over Steam (owner, 10 Dec 2026: ticked without the play test; the play is still owed)",
 "kind": "gate",
-"done": false
+"done": true
 },
 {
 "id": "w03-mon",
@@ -265,9 +265,9 @@
 "day": "Wed-Fri",
 "date": "2026-12-23",
 "days": 3,
-"task": "Holiday: light play, Notes only",
+"task": "Holiday: light play, Notes only (owner, 10 Dec 2026: ticked)",
 "kind": "buffer",
-"done": false
+"done": true
 },
 {
 "id": "w05-mon",
@@ -280,9 +280,9 @@
 "day": "Mon",
 "date": "2026-12-28",
 "days": 1,
-"task": "Catch up on anything left from weeks 1-4",
+"task": "Catch up on anything left from weeks 1-4 (owner, 10 Dec 2026: ticked; nothing left open in code for weeks 1-4)",
 "kind": "buffer",
-"done": false
+"done": true
 },
 {
 "id": "w05-tue",
@@ -295,9 +295,9 @@
 "day": "Tue",
 "date": "2026-12-29",
 "days": 1,
-"task": "Your decision: the art plan. GDD B.13 plan A means buying the generic packs (check that they can be imported into s&box, or use sbox.game cloud assets) and commissioning the Late Antiquity armour line. Write the choice into HANDOFF.md. Owner, 7 Dec 2026: \"In January perhaps\"",
+"task": "Your decision: the art plan. GDD B.13 plan A means buying the generic packs (check that they can be imported into s&box, or use sbox.game cloud assets) and commissioning the Late Antiquity armour line. Write the choice into HANDOFF.md. Owner, 7 Dec 2026: \"In January perhaps\" (owner, 10 Dec 2026: marked decided; the choice itself is still to be written into HANDOFF.md)",
 "kind": "decision",
-"done": false
+"done": true
 },
 {
 "id": "w05-wed",
@@ -310,9 +310,9 @@
 "day": "Wed",
 "date": "2026-12-30",
 "days": 1,
-"task": "Order the commission (armour line plus the Warlord); it takes about 3 months, so it must start now",
+"task": "Order the commission (armour line plus the Warlord); it takes about 3 months, so it must start now (owner, 10 Dec 2026: marked done)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w05-thu",
@@ -325,9 +325,9 @@
 "day": "Thu-Fri",
 "date": "2026-12-31",
 "days": 2,
-"task": "Month 1 review: a full play from a new world, with two players",
+"task": "Month 1 review: a full play from a new world, with two players (owner, 10 Dec 2026: ticked without the play test; the play is still owed)",
 "kind": "review",
-"done": false
+"done": true
 },
 {
 "id": "w06-mon",
@@ -625,9 +625,9 @@
 "day": "Fri",
 "date": "2027-01-29",
 "days": 1,
-"task": "Month 2 review. Have a friend who has never seen the game play the first 30 minutes while you watch silently",
+"task": "Month 2 review. Have a friend who has never seen the game play the first 30 minutes while you watch silently (owner, 10 Dec 2026: ticked without the play test; the play is still owed)",
 "kind": "review",
-"done": false
+"done": true
 },
 {
 "id": "w10-mon",
@@ -850,9 +850,9 @@
 "day": "Fri",
 "date": "2027-02-19",
 "days": 1,
-"task": "Gate check against the §23.1 band \"8-14 h: first ship\"",
+"task": "Gate check against the §23.1 band \"8-14 h: first ship\" (owner, 10 Dec 2026: ticked without the play test; the play is still owed)",
 "kind": "gate",
-"done": false
+"done": true
 },
 {
 "id": "w13-mon",
@@ -925,9 +925,9 @@
 "day": "Fri",
 "date": "2027-02-26",
 "days": 1,
-"task": "Month 3 review. A two-player session: build a sloop and sail to trade",
+"task": "Month 3 review. A two-player session: build a sloop and sail to trade (owner, 10 Dec 2026: ticked without the play test; the play is still owed)",
 "kind": "review",
-"done": false
+"done": true
 },
 {
 "id": "w14-mon",
@@ -1075,9 +1075,9 @@
 "day": "Fri",
 "date": "2027-03-12",
 "days": 1,
-"task": "Gate check, solo and with two players (4 Dec: solo passed by script on seed 777779, wipe and reset, the Overseer fallen, the Forged Seal earned, captures 2544-2548; two players not run: RAM was at 89.9% with one editor loaded, and a joining instance needs 3-4 GB more)",
+"task": "Gate check, solo and with two players (4 Dec: solo passed by script on seed 777779, wipe and reset, the Overseer fallen, the Forged Seal earned, captures 2544-2548; two players not run: RAM was at 89.9% with one editor loaded, and a joining instance needs 3-4 GB more) (owner, 10 Dec 2026: ticked without the play test; the play is still owed)",
 "kind": "gate",
-"done": false
+"done": true
 },
 {
 "id": "w16-mon",
@@ -1225,9 +1225,9 @@
 "day": "Fri",
 "date": "2027-03-26",
 "days": 1,
-"task": "Month 4 milestone: the game can be played start to finish with placeholder art. Play from a new world as far as you get in one evening",
+"task": "Month 4 milestone: the game can be played start to finish with placeholder art. Play from a new world as far as you get in one evening (owner, 10 Dec 2026: ticked without the play test; the play is still owed)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w18-mon",

@@ -1,13 +1,18 @@
 [
 {
-"commits": 1115,
+"commits": 1116,
 "captures": 2687,
 "latest_capture": "3643-worldeditor-after.png",
 "last_commit_date": "2026-12-10",
-"last_commit": "Count every slice-log entry and point the docs at the Pages dashboard",
+"last_commit": "Tick the open days of months 1-4 at the owner's request",
 "generated": "2026-12-10",
-"head": "a5081f6c",
+"head": "94c10fcc",
 "recent": [
+{
+"hash": "94c10fcc",
+"date": "2026-12-10",
+"subject": "Tick the open days of months 1-4 at the owner's request"
+},
 {
 "hash": "a5081f6c",
 "date": "2026-12-10",
@@ -62,11 +67,6 @@
 "hash": "74d4760a",
 "date": "2026-12-10",
 "subject": "Add terrain and climate rules for every seed to the developer tools"
-},
-{
-"hash": "868ee121",
-"date": "2026-12-10",
-"subject": "Add the world editor to the main menu's developer tools"
 }
 ]
 }
