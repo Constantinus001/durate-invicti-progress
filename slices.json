@@ -128,5 +128,630 @@
 "slice": "25",
 "n": 25,
 "title": "Beds and sleep"
+},
+{
+"slice": "26",
+"n": 26,
+"title": "Co-op, part 1: lobby, join, a player each"
+},
+{
+"slice": "27",
+"n": 27,
+"title": "Co-op, part 2: harvesting for everyone"
+},
+{
+"slice": "28",
+"n": 28,
+"title": "Co-op, part 3: building for everyone"
+},
+{
+"slice": "29",
+"n": 29,
+"title": "Week 1 gate: two players walk, chop and build on one island"
+},
+{
+"slice": "30",
+"n": 30,
+"title": "Co-op, part 4: bags, crafting and chests on the host"
+},
+{
+"slice": "31",
+"n": 31,
+"title": "Co-op, part 5: vitals, downed and revive on the host"
+},
+{
+"slice": "32",
+"n": 32,
+"title": "Co-op, part 6: raids, the fight and the night on the host"
+},
+{
+"slice": "33",
+"n": 33,
+"title": "Co-op, part 7: saves keep every player"
+},
+{
+"slice": "34",
+"n": 34,
+"title": "Editable terrain, the decision"
+},
+{
+"slice": "35",
+"n": 35,
+"title": "The planet under the island"
+},
+{
+"slice": "36",
+"n": 36,
+"title": "Streaming around every player"
+},
+{
+"slice": "37",
+"n": 37,
+"title": "The 60/40 sea and the GDD's spawn rules"
+},
+{
+"slice": "38",
+"n": 38,
+"title": "Saves keep the planet"
+},
+{
+"slice": "39",
+"n": 39,
+"title": "Week 6 gate: off the island's edge"
+},
+{
+"slice": "40",
+"n": 40,
+"title": "Smelting and the iron tier"
+},
+{
+"slice": "41",
+"n": 41,
+"title": "Farming: plots, seeds, watering and six crops"
+},
+{
+"slice": "42",
+"n": 42,
+"title": "The sea, part 1: buoyancy for physics bodies"
+},
+{
+"slice": "43",
+"n": 43,
+"title": "The sea, part 2: a three-part raft, the helm and riding it"
+},
+{
+"slice": "44",
+"n": 44,
+"title": "The sea, part 3: swimming, boarding and breath at sea"
+},
+{
+"slice": "45",
+"n": 45,
+"title": "Ships, part 1: ships from the regular building pieces"
+},
+{
+"slice": "46",
+"n": 46,
+"title": "Ships, part 2: hulls float on the air they enclose"
+},
+{
+"slice": "47",
+"n": 47,
+"title": "Ships, part 3: the raft gate with two players, and the slipway's first run"
+},
+{
+"slice": "48",
+"n": 48,
+"title": "Ships, part 4: the shipwright's readout"
+},
+{
+"slice": "49",
+"n": 49,
+"title": "Ships, part 5: wind, sails and the helm"
+},
+{
+"slice": "50",
+"n": 50,
+"title": "Ships, part 6: the sea trial, blueprints and saved ships"
+},
+{
+"slice": "51",
+"n": 51,
+"title": "Ships, part 7: the week 11 gate in the editor"
+},
+{
+"slice": "52",
+"n": 52,
+"title": "Cooking from the farm, and hens"
+},
+{
+"slice": "53",
+"n": 53,
+"title": "Stats, levels, perk trees and armor"
+},
+{
+"slice": "54",
+"n": 54,
+"title": "Wells, the windmill and the first twenty minutes"
+},
+{
+"slice": "55",
+"n": 55,
+"title": "Two players far apart, and the cave clear of the spawn"
+},
+{
+"slice": "56",
+"n": 56,
+"title": "Voyages, part 1: sailing between landmasses"
+},
+{
+"slice": "57",
+"n": 57,
+"title": "Voyages, part 2: the shared sea chart, charted as you sail"
+},
+{
+"slice": "58",
+"n": 58,
+"title": "The opening, run beat by beat"
+},
+{
+"slice": "59",
+"n": 59,
+"title": "Unity retired"
+},
+{
+"slice": "60",
+"n": 60,
+"title": "Not verified"
+},
+{
+"slice": "61",
+"n": 61,
+"title": "Editable terrain chunks"
+},
+{
+"slice": "62",
+"n": 62,
+"title": "The dig and fill tool"
+},
+{
+"slice": "63",
+"n": 63,
+"title": "Terrain edits in the save and across the network"
+},
+{
+"slice": "64",
+"n": 64,
+"title": "Caves from the seed"
+},
+{
+"slice": "65",
+"n": 65,
+"title": "Iron underground, and the cave's light"
+},
+{
+"slice": "66",
+"n": 66,
+"title": "The editable ground, switched on"
+},
+{
+"slice": "67",
+"n": 67,
+"title": "Co-op: every player wears their own character"
+},
+{
+"slice": "68",
+"n": 68,
+"title": "Caves keep clear of the spawn beach, at slice scale"
+},
+{
+"slice": "69",
+"n": 69,
+"title": "The owner's painted icons"
+},
+{
+"slice": "70",
+"n": 70,
+"title": "No AI art: ChronoLars icons replace the painted ones"
+},
+{
+"slice": "71",
+"n": 71,
+"title": "Combat and animation pass: the attack chain, one-shot clips, a carried spear"
+},
+{
+"slice": "72",
+"n": 72,
+"title": "Retargeted combat and work clips: Universal Animation Library 2 and Kevin Iglesias"
+},
+{
+"slice": "73",
+"n": 73,
+"title": "The look, lighting slice 1: post stack and hourly light"
+},
+{
+"slice": "74",
+"n": 74,
+"title": "The look, grass and ground pass"
+},
+{
+"slice": "75",
+"n": 75,
+"title": "Worn trails and falling trees"
+},
+{
+"slice": "76",
+"n": 76,
+"title": "What the B.5 sites hold"
+},
+{
+"slice": "77",
+"n": 77,
+"title": "The castrum dungeon kit"
+},
+{
+"slice": "78",
+"n": 78,
+"title": "Caves and the first mini-boss"
+},
+{
+"slice": "79",
+"n": 79,
+"title": "Month 4 Friday gates"
+},
+{
+"slice": "80",
+"n": 80,
+"title": "Historical ships: planked hulls, the knarr, liburna, corbita and cog"
+},
+{
+"slice": "81",
+"n": 81,
+"title": "The ship editor and hulls that fit"
+},
+{
+"slice": "82",
+"n": 82,
+"title": "Ships made beautiful: built-in castles, rigging, rails and sails"
+},
+{
+"slice": "83",
+"n": 83,
+"title": "Castles shaped into the hull and 2.2 m interiors"
+},
+{
+"slice": "84",
+"n": 84,
+"title": "Ship fixes: dry holds, riders, lower castles, oars, fitted planks"
+},
+{
+"slice": "85",
+"n": 85,
+"title": "Town life, requests and town animals"
+},
+{
+"slice": "86",
+"n": 86,
+"title": "Settings: a Mods tab to turn mods on and off"
+},
+{
+"slice": "87",
+"n": 87,
+"title": "Mods: every folder under mods/ loads, and mods can change the base game"
+},
+{
+"slice": "88",
+"n": 88,
+"title": "Grid-street towns and better houses"
+},
+{
+"slice": "89",
+"n": 89,
+"title": "Mods hot-swap, and every texture and the UI can be replaced"
+},
+{
+"slice": "90",
+"n": 90,
+"title": "Developer console: read logs and run diagnostics in the game"
+},
+{
+"slice": "91",
+"n": 91,
+"title": "Settings: a Debug tab"
+},
+{
+"slice": "92",
+"n": 92,
+"title": "Third person: a human walk, idle and run, checked by anim_diag"
+},
+{
+"slice": "93",
+"n": 93,
+"title": "Third person: weapons and tools held like a person on the move, mining two-handed"
+},
+{
+"slice": "94",
+"n": 94,
+"title": "UI frames from Kenney's Fantasy UI Borders, and the chart's hidden text"
+},
+{
+"slice": "95",
+"n": 95,
+"title": "The pause menu without Character and Debug"
+},
+{
+"slice": "96",
+"n": 96,
+"title": "The world loads before the loading screen lifts"
+},
+{
+"slice": "97",
+"n": 97,
+"title": "RAM diagnostic log"
+},
+{
+"slice": "98",
+"n": 98,
+"title": "RAM cuts, the RAM guard read the editor, more grass, hitches and leaks"
+},
+{
+"slice": "99",
+"n": 99,
+"title": "World generation: faster, no main-thread freeze, every town on a walkable sea shore"
+},
+{
+"slice": "100",
+"n": 100,
+"title": "Characters: skin relief, eyes, face range, hair cards, wool and leather cloth, smooth clothes"
+},
+{
+"slice": "101",
+"n": 101,
+"title": "Characters: realistic head shapes and body anatomy from a CC0 sculpt"
+},
+{
+"slice": "102",
+"n": 102,
+"title": "Characters: hair that hugs the head, finer faces, a natural bust, buttocks and waist, clothes without holes, no nudity, a strophium on straps, and an A-pose creator"
+},
+{
+"slice": "103",
+"n": 103,
+"title": "Castles you can walk, and ruins that look ruined"
+},
+{
+"slice": "104",
+"n": 104,
+"title": "Seeds of exactly 15 digits, a fresh one for every new world"
+},
+{
+"slice": "105",
+"n": 105,
+"title": "Skills as a list under headings, twelve more skills"
+},
+{
+"slice": "106",
+"n": 106,
+"title": "F eats and binds wounds from the bag again"
+},
+{
+"slice": "107",
+"n": 107,
+"title": "Starving and thirst can kill"
+},
+{
+"slice": "108",
+"n": 108,
+"title": "Town streets that fade into earth"
+},
+{
+"slice": "109",
+"n": 109,
+"title": "Spawning on the ground, in first person"
+},
+{
+"slice": "110",
+"n": 110,
+"title": "A mission editor in the game"
+},
+{
+"slice": "111",
+"n": 111,
+"title": "Menu music and two more wild tracks"
+},
+{
+"slice": "112",
+"n": 112,
+"title": "Quest chains, saving into the game's files, and a survival opening"
+},
+{
+"slice": "113",
+"n": 113,
+"title": "Fibre and seeds from bushes and grass"
+},
+{
+"slice": "114",
+"n": 114,
+"title": "Quest XP paid, item rewards, and a content check for missions"
+},
+{
+"slice": "115",
+"n": 115,
+"title": "Grass drawn by the graphics card, a trial"
+},
+{
+"slice": "116",
+"n": 116,
+"title": "No more cliff steps across the land"
+},
+{
+"slice": "117",
+"n": 117,
+"title": "Valheim-style targets: presets, upscalers, Recent areas and World distance"
+},
+{
+"slice": "118",
+"n": 118,
+"title": "The sea after s&box's 9 Dec update"
+},
+{
+"slice": "119",
+"n": 119,
+"title": "Arm and leg sliders, slender bodies, the cloak builds again"
+},
+{
+"slice": "120",
+"n": 120,
+"title": "The ground's noise fields, baked round the player"
+},
+{
+"slice": "121",
+"n": 121,
+"title": "The far ground's colour, baked from above"
+},
+{
+"slice": "122",
+"n": 122,
+"title": "The far woods as pictures of the real trees"
+},
+{
+"slice": "123",
+"n": 123,
+"title": "The two-handed axe and pick: the owner's reference hold, a straight left arm, no tunic in view"
+},
+{
+"slice": "124",
+"n": 124,
+"title": "Bug fixes in the armour builder's rules, and a content guard"
+},
+{
+"slice": "125",
+"n": 125,
+"title": "Stack moves that could lose items"
+},
+{
+"slice": "126",
+"n": 126,
+"title": "The site spot search, 2.4x cheaper with the same answers"
+},
+{
+"slice": "127",
+"n": 127,
+"title": "The road distance: no garbage, about 3x faster"
+},
+{
+"slice": "128",
+"n": 128,
+"title": "Two repeated ground questions removed"
+},
+{
+"slice": "129",
+"n": 129,
+"title": "InClearing looks only at what is near"
+},
+{
+"slice": "130",
+"n": 130,
+"title": "A hired man's gear page on the party screen"
+},
+{
+"slice": "131",
+"n": 131,
+"title": "The kingdom: founding, claims, tiers, taxes, subjects, offices, unrest, diplomacy"
+},
+{
+"slice": "132",
+"n": 132,
+"title": "Content to budget: the Appendix B ledger, three forge weapons, the oval shield"
+},
+{
+"slice": "133",
+"n": 133,
+"title": "Recruits: the B.8 sheets, the crew's cap, larder and recovery"
+},
+{
+"slice": "134",
+"n": 134,
+"title": "Mounts: stamina, carts, the ox plow, stables, breeding and the gear"
+},
+{
+"slice": "135",
+"n": 135,
+"title": "The example mod: a weapon and a recipe without touching the project"
+},
+{
+"slice": "136",
+"n": 136,
+"title": "Saves across versions: a check for every framework module"
+},
+{
+"slice": "137",
+"n": 137,
+"title": "Items to budget: icons and where each item comes from"
+},
+{
+"slice": "138",
+"n": 138,
+"title": "The kingdom screen's four tabs, as data"
+},
+{
+"slice": "139",
+"n": 139,
+"title": "The recruit party screen"
+},
+{
+"slice": "140",
+"n": 140,
+"title": "Skip unused terrain detail noise"
+},
+{
+"slice": "141",
+"n": 141,
+"title": "Skip temperature outside dry terrain"
+},
+{
+"slice": "142",
+"n": 142,
+"title": "Reuse water and skip unused grove noise"
+},
+{
+"slice": "143",
+"n": 143,
+"title": "Far ground grain sample candidate"
+},
+{
+"slice": "144",
+"n": 144,
+"title": "Developer tools on the main menu: rules for every world, F2 gone"
+},
+{
+"slice": "145",
+"n": 145,
+"title": "The world editor: objects placed and taken away in every world"
+},
+{
+"slice": "146",
+"n": 146,
+"title": "Terrain and climate rules for every seed"
+},
+{
+"slice": "147",
+"n": 147,
+"title": "Sword designs forged as weapons; items beyond materials; deleting designs"
+},
+{
+"slice": "148",
+"n": 148,
+"title": "The stronghold's sluices: drain, cross, close"
+},
+{
+"slice": "149",
+"n": 149,
+"title": "The stronghold's drop gate falls"
+},
+{
+"slice": "150",
+"n": 150,
+"title": "The retinue on the road, and their water"
 }
 ]

@@ -1,13 +1,18 @@
 [
 {
-"commits": 1114,
-"captures": 2683,
-"latest_capture": "3639-fp-right-arm-lowered.png",
+"commits": 1115,
+"captures": 2687,
+"latest_capture": "3643-worldeditor-after.png",
 "last_commit_date": "2026-12-10",
-"last_commit": "Fix the two editor-only compile errors in the 9-10 Dec work",
+"last_commit": "Count every slice-log entry and point the docs at the Pages dashboard",
 "generated": "2026-12-10",
-"head": "78cb2770",
+"head": "a5081f6c",
 "recent": [
+{
+"hash": "a5081f6c",
+"date": "2026-12-10",
+"subject": "Count every slice-log entry and point the docs at the Pages dashboard"
+},
 {
 "hash": "78cb2770",
 "date": "2026-12-10",
@@ -62,11 +67,6 @@
 "hash": "868ee121",
 "date": "2026-12-10",
 "subject": "Add the world editor to the main menu's developer tools"
-},
-{
-"hash": "49ce19b6",
-"date": "2026-12-10",
-"subject": "Move developer tools to the main menu with rules for every world"
 }
 ]
 }
