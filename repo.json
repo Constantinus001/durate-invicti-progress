@@ -1,72 +1,72 @@
 [
 {
-"commits": 827,
-"captures": 1448,
-"latest_capture": "2558-sinking-wreck.png",
-"last_commit_date": "2026-12-04",
-"last_commit": "Make a holed, laden ship sink: sealing pieces float on their wood only",
-"generated": "2026-12-04",
-"head": "e9b236c9",
+"commits": 1114,
+"captures": 2683,
+"latest_capture": "3639-fp-right-arm-lowered.png",
+"last_commit_date": "2026-12-10",
+"last_commit": "Fix the two editor-only compile errors in the 9-10 Dec work",
+"generated": "2026-12-10",
+"head": "78cb2770",
 "recent": [
 {
-"hash": "e9b236c9",
-"date": "2026-12-04",
-"subject": "Make a holed, laden ship sink: sealing pieces float on their wood only"
+"hash": "78cb2770",
+"date": "2026-12-10",
+"subject": "Fix the two editor-only compile errors in the 9-10 Dec work"
 },
 {
-"hash": "ed843bc8",
-"date": "2026-12-04",
-"subject": "Track the Quaternius licence meta and ignore Python bytecode"
+"hash": "f706ea2a",
+"date": "2026-12-10",
+"subject": "Fix the two compile errors left by the 9-10 Dec cloud merge"
 },
 {
-"hash": "9fec8ba3",
-"date": "2026-12-04",
-"subject": "Run the month 4 Friday gates and tick weeks 14 and 16"
+"hash": "cf78a006",
+"date": "2026-12-10",
+"subject": "Merge branch 'main' of https://github.com/Constantinus001/romavium"
 },
 {
-"hash": "37cc340c",
-"date": "2026-12-04",
-"subject": "Merge remote-tracking branch 'origin/release1/month-04' into release1/month-04-castrum"
+"hash": "f1dd6c62",
+"date": "2026-12-10",
+"subject": "Write the 10 Dec hand-over"
 },
 {
-"hash": "fac6bcbc",
-"date": "2026-12-04",
-"subject": "Verify the castrum walk in the editor and tick week 14 Mon-Thu"
+"hash": "b4abf01f",
+"date": "2026-12-10",
+"subject": "Bring the retinue into road fights and pay their water in waterskins"
 },
 {
-"hash": "4890016e",
-"date": "2026-12-04",
-"subject": "Verify Hrodric and the era gate in the editor and tick week 17 Mon-Thu"
+"hash": "3f42e179",
+"date": "2026-12-10",
+"subject": "Make the cavern stronghold's drop gate fall behind intruders"
 },
 {
-"hash": "c5bff069",
-"date": "2026-12-04",
-"subject": "Merge remote-tracking branch 'origin/release1/month-04' into release1/month-04-castrum"
+"hash": "b1d6b3e3",
+"date": "2026-12-10",
+"subject": "Add the cavern stronghold's sluice puzzle"
 },
 {
-"hash": "258d9713",
-"date": "2026-12-04",
-"subject": "Merge remote-tracking branch 'origin/release1/month-04' into release1/month-04-overseer"
+"hash": "6e5421aa",
+"date": "2026-12-10",
+"subject": "Log the sword forging and item kinds slice in the s&box README"
 },
 {
-"hash": "b91970ee",
-"date": "2026-12-04",
-"subject": "Fix two week 15 bugs found in the editor run and tick Mon-Thu"
+"hash": "65e90f89",
+"date": "2026-12-10",
+"subject": "Forge sword designs as weapons and make any item kind in the workbench"
 },
 {
-"hash": "856fd1eb",
-"date": "2026-12-04",
-"subject": "Drop a doubled blank line from the slice log after the month-04 merge"
+"hash": "74d4760a",
+"date": "2026-12-10",
+"subject": "Add terrain and climate rules for every seed to the developer tools"
 },
 {
-"hash": "736cad8b",
-"date": "2026-12-04",
-"subject": "Merge release1/month-04 into the week 16 enemies branch"
+"hash": "868ee121",
+"date": "2026-12-10",
+"subject": "Add the world editor to the main menu's developer tools"
 },
 {
-"hash": "52996bf0",
-"date": "2026-12-04",
-"subject": "Merge origin/main into the week 15 branch, retinue save now v22"
+"hash": "49ce19b6",
+"date": "2026-12-10",
+"subject": "Move developer tools to the main menu with rules for every world"
 }
 ]
 }

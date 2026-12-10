@@ -96,7 +96,7 @@
 "gdd": "15A",
 "stage": "12A",
 "file": "SocietySystems.cs",
-"summary": "Found realm, 6-settlement cap, tier from piece count, hourly taxes − upkeep, steward 75% rule"
+"summary": "Hall, banner and charter founding; claims (no overlap, raider suppression query); six settlements, one City, three Towns; tiers from piece count and required pi"
 },
 {
 "id": "sys:mods",
@@ -178,6 +178,15 @@
 "stage": "13",
 "file": "PlatformSystems.cs",
 "summary": "New: the twelve-emote wheel with held poses, identity and the inspect card, deed-earned titles, /me action lines, host-validated signs behind a host-supplied fi"
+},
+{
+"id": "sys:skills",
+"name": "Skills",
+"status": "Partial",
+"gdd": "16.3B",
+"stage": "6",
+"file": "SkillsSystem.cs",
+"summary": "23 skills under five headings (Combat, Agility, Gathering, Crafting, Survival), shown as a list with ten squares each (6 Dec 2026, owner: \"look like project zom"
 },
 {
 "id": "sys:threat",

@@ -295,7 +295,7 @@
 "day": "Tue",
 "date": "2026-12-29",
 "days": 1,
-"task": "Your decision: the art plan. GDD B.13 plan A means buying the generic packs (check that they can be imported into s&box, or use sbox.game cloud assets) and commissioning the Late Antiquity armour line. Write the choice into HANDOFF.md",
+"task": "Your decision: the art plan. GDD B.13 plan A means buying the generic packs (check that they can be imported into s&box, or use sbox.game cloud assets) and commissioning the Late Antiquity armour line. Write the choice into HANDOFF.md. Owner, 7 Dec 2026: \"In January perhaps\"",
 "kind": "decision",
 "done": false
 },
@@ -1240,7 +1240,7 @@
 "day": "Mon",
 "date": "2027-03-29",
 "days": 1,
-"task": "The hall, the banner and the registered claim (§15A.2)",
+"task": "The hall, the banner and the registered claim (§15A.2) (10 Dec, cloud, cloudcoding: rules and tests done in KingdomRules.cs/KingdomRealm.cs; the planet side in PlanetKingdom.cs is NOT compiled or run: needs editor check, HANDOFF §10)",
 "kind": "build",
 "done": false
 },
@@ -1255,7 +1255,7 @@
 "day": "Tue",
 "date": "2027-03-30",
 "days": 1,
-"task": "Settlement tiers from piece count; the monument (§15A.3)",
+"task": "Settlement tiers from piece count; the monument (§15A.3) (10 Dec, cloud, cloudcoding: rules and tests done in KingdomRules.cs/KingdomRealm.cs; the planet side in PlanetKingdom.cs is NOT compiled or run: needs editor check, HANDOFF §10)",
 "kind": "build",
 "done": false
 },
@@ -1270,7 +1270,7 @@
 "day": "Wed",
 "date": "2027-03-31",
 "days": 1,
-"task": "Taxes, tithes and upkeep (§15A.5)",
+"task": "Taxes, tithes and upkeep (§15A.5) (10 Dec, cloud, cloudcoding: rules and tests done in KingdomRules.cs/KingdomRealm.cs; the planet side in PlanetKingdom.cs is NOT compiled or run: needs editor check, HANDOFF §10)",
 "kind": "build",
 "done": false
 },
@@ -1285,7 +1285,7 @@
 "day": "Thu",
 "date": "2027-04-01",
 "days": 1,
-"task": "The four-tab kingdom screen",
+"task": "The four-tab kingdom screen (cloud 10 Dec: the tabs' contents and each rank's actions are engine-free and tested in Systems/KingdomScreen.cs; kingdom realm|settlements|offices|ledger prints them, NOT compiled; the Razor panel is not written)",
 "kind": "build",
 "done": false
 },
@@ -1315,7 +1315,7 @@
 "day": "Mon",
 "date": "2027-04-05",
 "days": 1,
-"task": "Subjects with beds and work (§15A.4)",
+"task": "Subjects with beds and work (§15A.4) (10 Dec, cloud: housing, growth and departures as counts in KingdomRealm, tested; subjects as walking recruits with a home are not done)",
 "kind": "build",
 "done": false
 },
@@ -1330,7 +1330,7 @@
 "day": "Tue",
 "date": "2027-04-06",
 "days": 1,
-"task": "Offices: the steward rule",
+"task": "Offices: the steward rule (10 Dec, cloud, cloudcoding: rules and tests done in KingdomRules.cs/KingdomRealm.cs; the planet side in PlanetKingdom.cs is NOT compiled or run: needs editor check, HANDOFF §10)",
 "kind": "build",
 "done": false
 },
@@ -1345,7 +1345,7 @@
 "day": "Wed",
 "date": "2027-04-07",
 "days": 1,
-"task": "Unrest, order and the law (§15A.6)",
+"task": "Unrest, order and the law (§15A.6) (10 Dec, cloud, cloudcoding: rules and tests done in KingdomRules.cs/KingdomRealm.cs; the planet side in PlanetKingdom.cs is NOT compiled or run: needs editor check, HANDOFF §10)",
 "kind": "build",
 "done": false
 },
@@ -1360,7 +1360,7 @@
 "day": "Thu",
 "date": "2027-04-08",
 "days": 1,
-"task": "Diplomacy standings and militia (§15A.7-8)",
+"task": "Diplomacy standings and militia (§15A.7-8) (10 Dec, cloud, cloudcoding: rules and tests done in KingdomRules.cs/KingdomRealm.cs; the planet side in PlanetKingdom.cs is NOT compiled or run: needs editor check, HANDOFF §10)",
 "kind": "build",
 "done": false
 },
@@ -1405,7 +1405,7 @@
 "day": "Tue",
 "date": "2027-04-13",
 "days": 1,
-"task": "The 8 roles with 3 tiers each, and their work (Appendix B.8)",
+"task": "The 8 roles with 3 tiers each, and their work (Appendix B.8) — *cloud 10 Dec: 24 sheets (+9 ship crew) in recruits.json and RecruitRules, tested; their work on the planet not built, loading not compiled*",
 "kind": "build",
 "done": false
 },
@@ -1420,7 +1420,7 @@
 "day": "Wed",
 "date": "2027-04-14",
 "days": 1,
-"task": "Crew on ships: helm, sails and repairs",
+"task": "Crew on ships: helm, sails and repairs — *cloud 10 Dec: Systems/ShipCrew.cs (posts, rigger trim, rowers, carpenter repairs from the hold, ship cap) and CrewSystem.ManShip, tested; the vessel code does not read them yet*",
 "kind": "build",
 "done": false
 },
@@ -1435,7 +1435,7 @@
 "day": "Thu",
 "date": "2027-04-15",
 "days": 1,
-"task": "Upkeep and protecting recruits (§15.3)",
+"task": "Upkeep and protecting recruits (§15.3) — *cloud 10 Dec: cap 6-12, larder 3 food / 2 water, half speed hungry, downed recover, in CrewSystem v3, tested; not on the planet yet*",
 "kind": "build",
 "done": false
 },
@@ -1465,7 +1465,7 @@
 "day": "Mon",
 "date": "2027-04-19",
 "days": 1,
-"task": "Taming and the five animals (sys:mounts hooked up)",
+"task": "Taming and the five animals (sys:mounts hooked up) — *cloud 10 Dec: the module had them; freeing from raider camps and breeding added (v2); not hooked to the planet, no animal art*",
 "kind": "build",
 "done": false
 },
@@ -1480,7 +1480,7 @@
 "day": "Tue",
 "date": "2027-04-20",
 "days": 1,
-"task": "Riding and its movement (§14A.4)",
+"task": "Riding and its movement (§14A.4) — *cloud 10 Dec: gallop stamina (40 s), trot until half recovered, MountSystem.Ride, tested; no riding on the planet*",
 "kind": "build",
 "done": false
 },
@@ -1495,7 +1495,7 @@
 "day": "Wed",
 "date": "2027-04-21",
 "days": 1,
-"task": "Pack loads, stables, feed and water",
+"task": "Pack loads, stables, feed and water — *cloud 10 Dec: carts x3 (ox, mule), stable room 2 + 1 a post; hay, saddle, pack saddle, plow harness, lead rope, stable, hitching post in content; not on the planet*",
 "kind": "build",
 "done": false
 },
@@ -1510,7 +1510,7 @@
 "day": "Thu",
 "date": "2027-04-22",
 "days": 1,
-"task": "The ox plow on farm plots",
+"task": "The ox plow on farm plots — *cloud 10 Dec: MountRules.PlowSeconds (4x hand speed); farm plots do not call it yet*",
 "kind": "build",
 "done": false
 },
@@ -1570,7 +1570,7 @@
 "day": "Mon",
 "date": "2027-05-03",
 "days": 1,
-"task": "40 recipes, costs checked against §17.4",
+"task": "40 recipes, costs checked against §17.4 (10 Dec, cloud: ledger in docs/CONTENT_LEDGER.md, tested; 30 of 40 carried after week 21's mount gear, three forge weapons added, the oval shield to B.1; the other 10 wait on systems; iron runs 1.6x §17.4, an owner decision for week 32)",
 "kind": "build",
 "done": false
 },
@@ -1585,7 +1585,7 @@
 "day": "Tue",
 "date": "2027-05-04",
 "days": 1,
-"task": "Items, icons and loot tables to budget",
+"task": "Items, icons and loot tables to budget — *cloud 10 Dec: icon and source audits tested (IconAuditTests, ItemSourcesTests): 29 of 142 items still a colour swatch (art pass), sbox:dirt has no source (owner decision); docs/CONTENT_LEDGER.md*",
 "kind": "build",
 "done": false
 },
@@ -1600,7 +1600,7 @@
 "day": "Wed",
 "date": "2027-05-05",
 "days": 1,
-"task": "About 160 POI instances placed across the world (B.5)",
+"task": "About 160 POI instances placed across the world (B.5) (10 Dec, cloud: measured, 172-210 sites plus towns on ten seeds, about 25% over; the lever is left to the owner, docs/CONTENT_LEDGER.md)",
 "kind": "build",
 "done": false
 },
@@ -1630,7 +1630,7 @@
 "day": "Fri",
 "date": "2027-05-07",
 "days": 1,
-"task": "Gate check: the content ledger (B.0) is all green",
+"task": "Gate check: the content ledger (B.0) is all green (the ledger exists and is tested: ContentLedgerTests.cs; not green yet)",
 "kind": "gate",
 "done": false
 },
@@ -2080,7 +2080,7 @@
 "day": "Wed",
 "date": "2027-06-23",
 "days": 1,
-"task": "Save-load across versions (old saves must load)",
+"task": "Save-load across versions (old saves must load) — *cloud 10 Dec, a start: tools/engine-free-check/SaveCheck.cs round-trips the 19 framework modules and loads older crew/kingdom/mount saves with their data; PlanetSave across versions and a real old save in the editor still to do*",
 "kind": "build",
 "done": false
 },
@@ -2290,7 +2290,7 @@
 "day": "Tue",
 "date": "2027-07-13",
 "days": 1,
-"task": "Mod loader: a test mod adds a weapon and a recipe without touching the project (stage 13 done-when)",
+"task": "Mod loader: a test mod adds a weapon and a recipe without touching the project (stage 13 done-when) — *cloud 10 Dec: tools/example-mod/forgehand (a weapon, its forge recipe, its price) loads with 0 errors through ModuleOrder, ContentMerge and the Validator in ExampleModTests.cs; not yet dropped into a real data folder and played*",
 "kind": "build",
 "done": false
 },
