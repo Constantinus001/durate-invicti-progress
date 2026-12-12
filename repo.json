@@ -1,72 +1,72 @@
 [
 {
-"commits": 1116,
-"captures": 2687,
-"latest_capture": "3643-worldeditor-after.png",
-"last_commit_date": "2026-12-10",
-"last_commit": "Tick the open days of months 1-4 at the owner's request",
-"generated": "2026-12-10",
-"head": "94c10fcc",
+"commits": 1587,
+"captures": 2918,
+"latest_capture": "4050-ship-crew-marines-10s-on.png",
+"last_commit_date": "2026-12-12",
+"last_commit": "Tick crew on ships: G near home checked in the editor",
+"generated": "2026-12-12",
+"head": "388cdb7c",
 "recent": [
 {
-"hash": "94c10fcc",
-"date": "2026-12-10",
-"subject": "Tick the open days of months 1-4 at the owner's request"
+"hash": "388cdb7c",
+"date": "2026-12-12",
+"subject": "Tick crew on ships: G near home checked in the editor"
 },
 {
-"hash": "a5081f6c",
-"date": "2026-12-10",
-"subject": "Count every slice-log entry and point the docs at the Pages dashboard"
+"hash": "3430df11",
+"date": "2026-12-12",
+"subject": "Export the Annals as a page at the campaign's end"
 },
 {
-"hash": "78cb2770",
-"date": "2026-12-10",
-"subject": "Fix the two editor-only compile errors in the 9-10 Dec work"
+"hash": "d8761e18",
+"date": "2026-12-12",
+"subject": "Take the crew's G call through one method, and check it near home from a script"
 },
 {
-"hash": "f706ea2a",
-"date": "2026-12-10",
-"subject": "Fix the two compile errors left by the 9-10 Dec cloud merge"
+"hash": "6f09e22d",
+"date": "2026-12-12",
+"subject": "Add an interactive Release 1 roadmap built from the plan"
 },
 {
-"hash": "cf78a006",
-"date": "2026-12-10",
-"subject": "Merge branch 'main' of https://github.com/Constantinus001/romavium"
+"hash": "1d62395f",
+"date": "2026-12-12",
+"subject": "Record the rest of ship crew's editor run: rowers, the larder at sea, deck defence"
 },
 {
-"hash": "f1dd6c62",
-"date": "2026-12-10",
-"subject": "Write the 10 Dec hand-over"
+"hash": "521e15e1",
+"date": "2026-12-12",
+"subject": "Give the crew check planks and rope for the oarlocks"
 },
 {
-"hash": "b4abf01f",
-"date": "2026-12-10",
-"subject": "Bring the retinue into road fights and pay their water in waterskins"
+"hash": "4135f79a",
+"date": "2026-12-12",
+"subject": "Forge jewellery and mint coin from silver and gold"
 },
 {
-"hash": "3f42e179",
-"date": "2026-12-10",
-"subject": "Make the cavern stronghold's drop gate fall behind intruders"
+"hash": "a04a1b51",
+"date": "2026-12-12",
+"subject": "Power stations from mills through conduit poles"
 },
 {
-"hash": "b1d6b3e3",
-"date": "2026-12-10",
-"subject": "Add the cavern stronghold's sluice puzzle"
+"hash": "d2096fe1",
+"date": "2026-12-12",
+"subject": "Give the Annals each era's voice"
 },
 {
-"hash": "6e5421aa",
-"date": "2026-12-10",
-"subject": "Log the sword forging and item kinds slice in the s&box README"
+"hash": "0fd54aa2",
+"date": "2026-12-12",
+"subject": "Extend the ship crew check: oars, the larder at sea, marines defending her deck"
 },
 {
-"hash": "65e90f89",
-"date": "2026-12-10",
-"subject": "Forge sword designs as weapons and make any item kind in the workbench"
+"hash": "a5470f51",
+"date": "2026-12-12",
+"subject": "Add the carried pitch torch"
 },
 {
-"hash": "74d4760a",
-"date": "2026-12-10",
-"subject": "Add terrain and climate rules for every seed to the developer tools"
+"hash": "9d9cfb5b",
+"date": "2026-12-12",
+"subject": "Hold the Tumultus until dusk at the target"
 }
 ]
 }

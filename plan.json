@@ -1285,7 +1285,7 @@
 "day": "Thu",
 "date": "2027-04-01",
 "days": 1,
-"task": "The four-tab kingdom screen (cloud 10 Dec: the tabs' contents and each rank's actions are engine-free and tested in Systems/KingdomScreen.cs; kingdom realm|settlements|offices|ledger prints them, NOT compiled; the Razor panel is not written)",
+"task": "The four-tab kingdom screen (cloud 10 Dec: the tabs' contents and each rank's actions are engine-free and tested in Systems/KingdomScreen.cs; kingdom realm|settlements|offices|ledger prints them. 11 Dec: compiles; the Razor panel UI/KingdomScreenPanel.razor on Y is written with deposit, withdraw, the law and taking an office; NOT yet run in the editor)",
 "kind": "build",
 "done": false
 },
@@ -1315,7 +1315,7 @@
 "day": "Mon",
 "date": "2027-04-05",
 "days": 1,
-"task": "Subjects with beds and work (§15A.4) (10 Dec, cloud: housing, growth and departures as counts in KingdomRealm, tested; subjects as walking recruits with a home are not done)",
+"task": "Subjects with beds and work (§15A.4) (10 Dec, cloud: housing, growth and departures as counts in KingdomRealm, tested. 11 Dec: the subjects drawn as people, each with a bed and a post, Systems/SubjectRoster.cs tested and PlanetSubjects.cs compiled; not run in the editor)",
 "kind": "build",
 "done": false
 },
@@ -1390,7 +1390,7 @@
 "day": "Mon",
 "date": "2027-04-12",
 "days": 1,
-"task": "Capture, supply and convince recruitment (§15.1)",
+"task": "Capture, supply and convince recruitment (§15.1) (11 Dec: blunt knock-out, bind and carry, the captive's stake, supply until he joins; CaptureRules tested, PlanetCaptives.cs compiled; not run in the editor)",
 "kind": "build",
 "done": false
 },
@@ -1405,7 +1405,7 @@
 "day": "Tue",
 "date": "2027-04-13",
 "days": 1,
-"task": "The 8 roles with 3 tiers each, and their work (Appendix B.8) — *cloud 10 Dec: 24 sheets (+9 ship crew) in recruits.json and RecruitRules, tested; their work on the planet not built, loading not compiled*",
+"task": "The 8 roles with 3 tiers each, and their work (Appendix B.8) — *cloud 10 Dec: 24 sheets (+9 ship crew) in recruits.json and RecruitRules, tested; 11 Dec: loading was already wired (PlanetKingdom.cs); their work at home built: posts by role, station speed and saving, a master's masterwork, gatherers' haul, the guard in a base raid (Systems/RecruitWork.cs tested, PlanetRecruits.cs compiled; not run in the editor)*",
 "kind": "build",
 "done": false
 },
@@ -1420,9 +1420,9 @@
 "day": "Wed",
 "date": "2027-04-14",
 "days": 1,
-"task": "Crew on ships: helm, sails and repairs — *cloud 10 Dec: Systems/ShipCrew.cs (posts, rigger trim, rowers, carpenter repairs from the hold, ship cap) and CrewSystem.ManShip, tested; the vessel code does not read them yet*",
+"task": "Crew on ships: helm, sails and repairs — *cloud 10 Dec: Systems/ShipCrew.cs (posts, rigger trim, rowers, carpenter repairs from the hold, ship cap) and CrewSystem.ManShip, tested; the vessel code does not read them yet. 11 Dec: read now (PlanetShipCrew.cs): G at the helm near home calls the crew aboard; riggers' trim, rowers, a carpenter's patching from the holds; compiled, not run in the editor; 12 Dec: marines at the deck posts fight pirate boarders on her deck and come over beside you when you board her, downed not lost (PlanetShipCrew.MusterMarines, ShipCrew.MarineSpot tested); not run in the editor; 12 Dec, editor (tools/ship-crew-check.cs, owner's sea test save): called aboard the sloop with a chest, 4 of 5 came (cap 5: one rigger post for her one sail), the rigger gives x1.13 sail push, a tier-1 carpenter patches 20 HP a minute from the planks in her hold (61% -> 62% in 30 s), both marines came over the rail when boarding a pirate and fought her crew (one of hers slain in 10 s; captures 4049, 4050). Later the same day: two oars take two rowers (cap 6, 240 N of pull), a day at sea eats 12 food and 8 water for 4 aboard from her hold and the next, short, halves their work (the rigger's boost x1.13 -> x1.07), and both marines turn out against three boarders on her own deck. Then G at the helm (tools/crew-home-check.cs, a six-floor home base laid on the shore): refused 428 m from home, at 240 m the free sea crew came aboard (a rigger and a marine; the carpenter stays ashore for a ship with no hold), and G again sent them ashore*",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w20-thu",
@@ -1435,7 +1435,7 @@
 "day": "Thu",
 "date": "2027-04-15",
 "days": 1,
-"task": "Upkeep and protecting recruits (§15.3) — *cloud 10 Dec: cap 6-12, larder 3 food / 2 water, half speed hungry, downed recover, in CrewSystem v3, tested; not on the planet yet*",
+"task": "Upkeep and protecting recruits (§15.3) — *cloud 10 Dec: cap 6-12, larder 3 food / 2 water, half speed hungry, downed recover, in CrewSystem v3, tested; not on the planet yet. 11 Dec: the larder reads the home base's chests each day (PlanetRecruits.UpdateLarder, RecruitRules.LarderDay tested); guards downed in a raid recover; compiled, not run in the editor; 12 Dec: reviving by hand: a fallen home guard or marine lies downed and holding E beside him for 3 s stands him up at 30% (PlanetRecruitRevive.cs, RetinueRules.NearestDowned tested); a ship's larder: the crew aboard a ship away from home eat from her holds (no well at sea), and a short hold slows only her crew (PlanetShipCrew.ShipLarders, ShipCrew.AboardCounts tested, CrewSystem.WorkRateAboard); not run in the editor*",
 "kind": "build",
 "done": false
 },
@@ -1465,7 +1465,7 @@
 "day": "Mon",
 "date": "2027-04-19",
 "days": 1,
-"task": "Taming and the five animals (sys:mounts hooked up) — *cloud 10 Dec: the module had them; freeing from raider camps and breeding added (v2); not hooked to the planet, no animal art*",
+"task": "Taming and the five animals (sys:mounts hooked up) — *cloud 10 Dec: the module had them; freeing from raider camps and breeding added (v2); not hooked to the planet, no animal art; 11 Dec: hooked up (PlanetMounts.cs): wild horse and donkey herds fixed by the seed (Planet/WildHerds.cs), three calm approaches with a lead rope tame one (MountRules.Approach, tested), G feeds hay and water, places saved in sys:mounts v3; the five bodies built in code from boxes; not run in the editor; buying in towns: a paddock by each town sells a mule and its regional animal at the GDD prices (PlanetMountMarket.cs), not run in the editor*",
 "kind": "build",
 "done": false
 },
@@ -1480,7 +1480,7 @@
 "day": "Tue",
 "date": "2027-04-20",
 "days": 1,
-"task": "Riding and its movement (§14A.4) — *cloud 10 Dec: gallop stamina (40 s), trot until half recovered, MountSystem.Ride, tested; no riding on the planet*",
+"task": "Riding and its movement (§14A.4) — *cloud 10 Dec: gallop stamina (40 s), trot until half recovered, MountSystem.Ride, tested; no riding on the planet; 11 Dec: E with a saddle rides a tamed animal: the walk times its pace, Shift gallops on its stamina, slopes over 35° refused, down at caves, buildings and deep water (PlanetMounts.cs); later 11 Dec: the riding pose (PlanetRiding.cs, Player/RidingRules.cs, tested): on from the side you stand on in 0.9 s, off down the left only nearly still, astride with the reins in fists, the trunk leaning into the walk, trot or gallop, the animal's legs on each gait's beat and pitched to the slope, the camera raised; not run in the editor*",
 "kind": "build",
 "done": false
 },
@@ -1495,7 +1495,7 @@
 "day": "Wed",
 "date": "2027-04-21",
 "days": 1,
-"task": "Pack loads, stables, feed and water — *cloud 10 Dec: carts x3 (ox, mule), stable room 2 + 1 a post; hay, saddle, pack saddle, plow harness, lead rope, stable, hitching post in content; not on the planet*",
+"task": "Pack loads, stables, feed and water — *cloud 10 Dec: carts x3 (ox, mule), stable room 2 + 1 a post; hay, saddle, pack saddle, plow harness, lead rope, stable, hitching post in content; not on the planet; 11 Dec: on the planet (PlanetMountYard.cs): R leads a tamed animal, putting on the pack saddle and hitching a hand cart (new item) from the pack; led, it adds its load to the bag (x3 with a cart); a stable piece makes its base a stable yard (2 a stable + 1 a post), the stable's hay feeds the hungry and lets pairs breed; not run in the editor; later 11 Dec: falls hurt mount and rider, lameness, stable healing, wandering when untethered, two-post hauling routes (PlanetMountCare.cs), not run in the editor; 12 Dec: mounts in co-op: the host keeps every animal and sends the herd to all, a friend's taming, buying, riding, feeding, leading and gear go up as that animal's record (PlanetCoopMounts.cs, Systems/MountSync.cs checked in tools/engine-free-check); not run with two instances*",
 "kind": "build",
 "done": false
 },
@@ -1510,7 +1510,7 @@
 "day": "Thu",
 "date": "2027-04-22",
 "days": 1,
-"task": "The ox plow on farm plots — *cloud 10 Dec: MountRules.PlowSeconds (4x hand speed); farm plots do not call it yet*",
+"task": "The ox plow on farm plots — *cloud 10 Dec: MountRules.PlowSeconds (4x hand speed); farm plots do not call it yet; 11 Dec: a harvested plot is spent and must be turned (hold E, 6 s by hand, 1.5 s with a tamed ox near and a plow harness in the pack; PlanetSave v33 plotspent); not run in the editor*",
 "kind": "build",
 "done": false
 },
@@ -1600,9 +1600,9 @@
 "day": "Wed",
 "date": "2027-05-05",
 "days": 1,
-"task": "About 160 POI instances placed across the world (B.5) (10 Dec, cloud: measured, 172-210 sites plus towns on ten seeds, about 25% over; the lever is left to the owner, docs/CONTENT_LEDGER.md)",
+"task": "About 160 POI instances placed across the world (B.5) (10 Dec, cloud: measured, 172-210 sites plus towns on ten seeds, about 25% over; 12 Dec, owner: cut to B.5's count: SiteAreaKm2 1400 to 3000, now 127-172 a world, median about 156, docs/WORLDGEN_AUDIT.md, docs/CONTENT_LEDGER.md)",
 "kind": "build",
-"done": false
+"done": true
 },
 {
 "id": "w23-thu",
@@ -1615,7 +1615,7 @@
 "day": "Thu",
 "date": "2027-05-06",
 "days": 1,
-"task": "Lore and signs at POIs; the objectives chain through to the boss",
+"task": "Lore and signs at POIs; the objectives chain through to the boss (11 Dec: lore and signs done: each B.5 site's sign and lore line, and graffiti in the castle ruins, SiteRulesTests; not run in the editor. The objectives half, owner 11 Dec \"feed from the book\": sys:objectives walks the book's Road through to each boss, Full guidance shows its line, GuideChainTests; not run in the editor)",
 "kind": "build",
 "done": false
 },

@@ -78,7 +78,7 @@
 "gdd": "12",
 "stage": "9",
 "file": "AdventureSystems.cs",
-"summary": "POI first-visit discovery."
+"summary": "POI first-visit discovery: on the planet (11 Dec 2026)"
 },
 {
 "id": "sys:farming",
@@ -129,10 +129,10 @@
 "id": "sys:objectives",
 "name": "Objectives",
 "status": "Partial",
-"gdd": "1",
+"gdd": "19A.4",
 "stage": "1",
 "file": "ObjectivesSystem.cs",
-"summary": "The first-hour guide: an ordered chain of goals from each pack's objectives.json (gather, craft, build, kill, dawn, purge, poi, level), counted from bus events,"
+"summary": "The first-hour guide fed from the book (11 Dec 2026): the Road's steps in order (survival quests, then the stages)"
 },
 {
 "id": "sys:pacing",
@@ -141,7 +141,7 @@
 "gdd": "23",
 "stage": "13",
 "file": "PlatformSystems.cs",
-"summary": "Play-time clock, records first time of each milestone for comparison with 23.1"
+"summary": "Play-time clock, records first time of each milestone for comparison with 23.1: levels, first mini-boss and dungeon, Purge, eras, and (11 Dec 2026)"
 },
 {
 "id": "sys:planet",
@@ -204,7 +204,7 @@
 "gdd": "5",
 "stage": "3",
 "file": "TimeSystem.cs",
-"summary": "15 + 15 min cycle, dawn/dusk events, local night by longitude, majority sleep skips to the bed's dawn."
+"summary": "Planet (11 Dec 2026, owner): 20-minute days and a 365-day year with seasons (Planet/Seasons.cs: a 23.44° tilt, the south half a year on, the tropics barely touc"
 },
 {
 "id": "sys:vessels",
