@@ -1,72 +1,72 @@
 [
 {
-"commits": 1587,
-"captures": 2918,
-"latest_capture": "4050-ship-crew-marines-10s-on.png",
+"commits": 1649,
+"captures": 3023,
+"latest_capture": "4117-fp-overhead-recovery.png",
 "last_commit_date": "2026-12-12",
-"last_commit": "Tick crew on ships: G near home checked in the editor",
+"last_commit": "Add town reputation slice 1 and a town-name banner",
 "generated": "2026-12-12",
-"head": "388cdb7c",
+"head": "a887b8ef",
 "recent": [
 {
-"hash": "388cdb7c",
+"hash": "a887b8ef",
 "date": "2026-12-12",
-"subject": "Tick crew on ships: G near home checked in the editor"
+"subject": "Add town reputation slice 1 and a town-name banner"
 },
 {
-"hash": "3430df11",
+"hash": "d4ee63cb",
 "date": "2026-12-12",
-"subject": "Export the Annals as a page at the campaign's end"
+"subject": "Add the dynamic movement design and its implementation plan"
 },
 {
-"hash": "d8761e18",
+"hash": "266448d4",
 "date": "2026-12-12",
-"subject": "Take the crew's G call through one method, and check it near home from a script"
+"subject": "Adapt combat clips to first person and smooth sword and spear transitions"
 },
 {
-"hash": "6f09e22d",
+"hash": "aa841632",
 "date": "2026-12-12",
-"subject": "Add an interactive Release 1 roadmap built from the plan"
+"subject": "Mark the first-person combat handoff as committed"
 },
 {
-"hash": "1d62395f",
+"hash": "8b6fd067",
 "date": "2026-12-12",
-"subject": "Record the rest of ship crew's editor run: rowers, the larder at sea, deck defence"
+"subject": "Key full-arm first-person sword blows and add the animation controller"
 },
 {
-"hash": "521e15e1",
+"hash": "ee469519",
 "date": "2026-12-12",
-"subject": "Give the crew check planks and rope for the oarlocks"
+"subject": "Add the graphics and sea controllers handoff"
 },
 {
-"hash": "4135f79a",
+"hash": "1f1c60f7",
 "date": "2026-12-12",
-"subject": "Forge jewellery and mint coin from silver and gold"
+"subject": "Add a graphics controller and a sea controller"
 },
 {
-"hash": "a04a1b51",
+"hash": "dd705930",
 "date": "2026-12-12",
-"subject": "Power stations from mills through conduit poles"
+"subject": "Add a wind sea and let the waves follow the weather"
 },
 {
-"hash": "d2096fe1",
+"hash": "2aac216f",
 "date": "2026-12-12",
-"subject": "Give the Annals each era's voice"
+"subject": "Make the sea more real and let waves break on the shore"
 },
 {
-"hash": "0fd54aa2",
+"hash": "eb5acbf0",
 "date": "2026-12-12",
-"subject": "Extend the ship crew check: oars, the larder at sea, marines defending her deck"
+"subject": "Replace the first-person handoff with the combat animation handoff"
 },
 {
-"hash": "a5470f51",
+"hash": "79f70b79",
 "date": "2026-12-12",
-"subject": "Add the carried pitch torch"
+"subject": "Hold the third-person spear overhand and carry it point forward"
 },
 {
-"hash": "9d9cfb5b",
+"hash": "d93982ee",
 "date": "2026-12-12",
-"subject": "Hold the Tumultus until dusk at the target"
+"subject": "Let the pommel twist the first-person wrist and hand"
 }
 ]
 }

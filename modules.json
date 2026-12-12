@@ -171,6 +171,15 @@
 "summary": "XP table from 17.8 via events; a rising curve (300 + 40 per level, tunable)"
 },
 {
+"id": "sys:reputation",
+"name": "Reputation",
+"status": "Partial",
+"gdd": "15B",
+"stage": "12A",
+"file": "ReputationSystem.cs",
+"summary": "The towns' memory of the crew (docs/TOWN_REPUTATION.md, slice 1 of 10, 12 Dec 2026): Esteem and Ill Repute per town (0-100, ranks at 10/30/60, reputation.* tuna"
+},
+{
 "id": "sys:roleplay",
 "name": "Roleplay",
 "status": "Partial",
