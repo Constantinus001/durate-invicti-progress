@@ -99,6 +99,15 @@
 "summary": "Hall, banner and charter founding; claims (no overlap, raider suppression query); six settlements, one City, three Towns; tiers from piece count and required pi"
 },
 {
+"id": "sys:law",
+"name": "Law",
+"status": "Partial",
+"gdd": "15B",
+"stage": "12A",
+"file": "LawSystem.cs",
+"summary": "The NPC towns' law (docs/TOWN_REPUTATION.md section 9): bounties per player and town, crimes seen by witnesses, stolen goods."
+},
+{
 "id": "sys:mods",
 "name": "Mods",
 "status": "Partial",
@@ -177,7 +186,7 @@
 "gdd": "15B",
 "stage": "12A",
 "file": "ReputationSystem.cs",
-"summary": "The towns' memory of the crew (docs/TOWN_REPUTATION.md, slice 1 of 10, 12 Dec 2026): Esteem and Ill Repute per town (0-100, ranks at 10/30/60, reputation.* tuna"
+"summary": "The towns' memory of the crew (docs/TOWN_REPUTATION.md, slices 1-6 of 10, 13 Dec 2026): Esteem and Ill Repute per town (0-100, ranks at 10/30/60, reputation.* t"
 },
 {
 "id": "sys:roleplay",

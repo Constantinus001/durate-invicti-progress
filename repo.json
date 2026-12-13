@@ -1,72 +1,72 @@
 [
 {
-"commits": 1649,
-"captures": 3023,
-"latest_capture": "4117-fp-overhead-recovery.png",
-"last_commit_date": "2026-12-12",
-"last_commit": "Add town reputation slice 1 and a town-name banner",
-"generated": "2026-12-12",
-"head": "a887b8ef",
+"commits": 1724,
+"captures": 3144,
+"latest_capture": "4295-new-man-townsfolk-woman.png",
+"last_commit_date": "2026-12-13",
+"last_commit": "Add fences, piracy on merchant ships and the Hero's gift",
+"generated": "2026-12-13",
+"head": "bd856dd4",
 "recent": [
 {
-"hash": "a887b8ef",
-"date": "2026-12-12",
-"subject": "Add town reputation slice 1 and a town-name banner"
+"hash": "bd856dd4",
+"date": "2026-12-13",
+"subject": "Add fences, piracy on merchant ships and the Hero's gift"
 },
 {
-"hash": "d4ee63cb",
-"date": "2026-12-12",
-"subject": "Add the dynamic movement design and its implementation plan"
+"hash": "d369cf4a",
+"date": "2026-12-13",
+"subject": "Let raiders swim, stand on piers and climb aboard from the water"
 },
 {
-"hash": "266448d4",
-"date": "2026-12-12",
-"subject": "Adapt combat clips to first person and smooth sword and spear transitions"
+"hash": "82d44d14",
+"date": "2026-12-13",
+"subject": "Add the towns' arrest, trial, gaol and bounty hunters"
 },
 {
-"hash": "aa841632",
-"date": "2026-12-12",
-"subject": "Mark the first-person combat handoff as committed"
+"hash": "f1f51a56",
+"date": "2026-12-13",
+"subject": "Shorten draw and grass distances per preset and add impostor grass"
 },
 {
-"hash": "8b6fd067",
-"date": "2026-12-12",
-"subject": "Key full-arm first-person sword blows and add the animation controller"
+"hash": "301bfee1",
+"date": "2026-12-13",
+"subject": "Check the stop settles still catch momentum's eased stops"
 },
 {
-"hash": "ee469519",
-"date": "2026-12-12",
-"subject": "Add the graphics and sea controllers handoff"
+"hash": "04fe91d2",
+"date": "2026-12-13",
+"subject": "Let a swimmer climb aboard a low deck or pier"
 },
 {
-"hash": "1f1c60f7",
-"date": "2026-12-12",
-"subject": "Add a graphics controller and a sea controller"
+"hash": "a76c411b",
+"date": "2026-12-13",
+"subject": "Let the towns' law charge crimes: striking townsfolk and the watch, and stall theft"
 },
 {
-"hash": "dd705930",
-"date": "2026-12-12",
-"subject": "Add a wind sea and let the waves follow the weather"
+"hash": "2722dd82",
+"date": "2026-12-13",
+"subject": "Check the new man walking, sprinting and as townsfolk in play"
 },
 {
-"hash": "2aac216f",
-"date": "2026-12-12",
-"subject": "Make the sea more real and let waves break on the shore"
+"hash": "3c022bd9",
+"date": "2026-12-13",
+"subject": "Give each townsperson their own way of walking"
 },
 {
-"hash": "eb5acbf0",
-"date": "2026-12-12",
-"subject": "Replace the first-person handoff with the combat animation handoff"
+"hash": "19f011f6",
+"date": "2026-12-13",
+"subject": "Let raiders gather speed and slow by their armour"
 },
 {
-"hash": "79f70b79",
-"date": "2026-12-12",
-"subject": "Hold the third-person spear overhand and carry it point forward"
+"hash": "a5c38555",
+"date": "2026-12-13",
+"subject": "Make broken promises cost a town's good name, and let time and penance mend it"
 },
 {
-"hash": "d93982ee",
-"date": "2026-12-12",
-"subject": "Let the pommel twist the first-person wrist and hand"
+"hash": "d1816486",
+"date": "2026-12-13",
+"subject": "Keep only the hook for bare-handed punches"
 }
 ]
 }

@@ -1625,48 +1625,228 @@
 "title": "A barracks at home speeds recovery"
 },
 {
+"slice": "325",
+"n": 325,
+"title": "First-person sword: the wrist follows the pommel, the thrust from the corner, a frontal overhead"
+},
+{
 "slice": "326",
 "n": 326,
-"title": "First-person sword: the wrist follows the pommel, the thrust from the corner, a frontal overhead"
+"title": "Sword slashes, eased guard turns, and the weapon held through a jump"
 },
 {
 "slice": "327",
 "n": 327,
-"title": "Sword slashes, eased guard turns, and the weapon held through a jump"
+"title": "A more real sea and breaking surf"
 },
 {
 "slice": "328",
 "n": 328,
-"title": "A more real sea and breaking surf"
+"title": "The jump fixed, and the combat and animation controller begun"
 },
 {
 "slice": "329",
 "n": 329,
-"title": "The jump fixed, and the combat and animation controller begun"
+"title": "Waves that follow the weather"
 },
 {
 "slice": "330",
 "n": 330,
-"title": "Waves that follow the weather"
+"title": "Graphics and sea controllers"
 },
 {
 "slice": "331",
 "n": 331,
-"title": "Graphics and sea controllers"
+"title": "First-person sword blows reworked, worst first"
 },
 {
 "slice": "332",
 "n": 332,
-"title": "First-person sword blows reworked, worst first"
+"title": "First-person sword: keyed full-arm poses"
 },
 {
 "slice": "333",
 "n": 333,
-"title": "First-person sword: keyed full-arm poses"
+"title": "Town reputation, slice 1, and the town banner"
 },
 {
 "slice": "334",
 "n": 334,
-"title": "Town reputation, slice 1, and the town banner"
+"title": "Dynamic movement, slice 1: momentum"
+},
+{
+"slice": "335",
+"n": 335,
+"title": "Town reputation, slice 2: prices, work offered and the towns in the book"
+},
+{
+"slice": "336",
+"n": 336,
+"title": "Dynamic movement, slice 2: body springs"
+},
+{
+"slice": "337",
+"n": 337,
+"title": "Dynamic movement, slice 3: feet on the ground, stairs, and a wider idle stance"
+},
+{
+"slice": "338",
+"n": 338,
+"title": "Dynamic movement, slice 4: ground, slope, winded and hurt speeds"
+},
+{
+"slice": "339",
+"n": 339,
+"title": "Dynamic movement, slices 5 and 6: combat footwork and what the head attends to"
+},
+{
+"slice": "340",
+"n": 340,
+"title": "Dynamic movement, slice 7: sidestep, circling, charge"
+},
+{
+"slice": "341",
+"n": 341,
+"title": "Dynamic movement, slice 8: slides, stumbles, landing roll"
+},
+{
+"slice": "342",
+"n": 342,
+"title": "Dynamic movement, slice 9: vault and climb"
+},
+{
+"slice": "343",
+"n": 343,
+"title": "Dynamic movement: one walk mode, and no gliding behind a menu"
+},
+{
+"slice": "344",
+"n": 344,
+"title": "Dynamic movement: a climbing raider's feet on the wall"
+},
+{
+"slice": "345",
+"n": 345,
+"title": "Dynamic movement, slice 10: raiders vault and climb by the player's rule"
+},
+{
+"slice": "346",
+"n": 346,
+"title": "Dynamic movement: climbing over tall walls, the vault tuned"
+},
+{
+"slice": "347",
+"n": 347,
+"title": "Dynamic movement, slice 9 follow-up: real vault and climb clips"
+},
+{
+"slice": "348",
+"n": 348,
+"title": "Town reputation, slice 3: more deeds earn Esteem"
+},
+{
+"slice": "349",
+"n": 349,
+"title": "Town reputation, slice 4: word travels"
+},
+{
+"slice": "350",
+"n": 350,
+"title": "The light tunnel was a hole in the fog box"
+},
+{
+"slice": "351",
+"n": 351,
+"title": "Coasts, first slices: chalk cliffs, a sloping sea bed, steeper cliffs, wet sand"
+},
+{
+"slice": "352",
+"n": 352,
+"title": "Coasts, second slices: coast kinds, rock platforms, rocky shores, coast boulders"
+},
+{
+"slice": "353",
+"n": 353,
+"title": "Light in the shade under cloud"
+},
+{
+"slice": "354",
+"n": 354,
+"title": "Coasts, third slices: driftwood, sea stacks, the wrack line"
+},
+{
+"slice": "355",
+"n": 355,
+"title": "The owner's new man, without muscle sliders"
+},
+{
+"slice": "356",
+"n": 356,
+"title": "Bright sunny days"
+},
+{
+"slice": "357",
+"n": 357,
+"title": "The water no longer clips at the shore"
+},
+{
+"slice": "358",
+"n": 358,
+"title": "The coast visible again"
+},
+{
+"slice": "359",
+"n": 359,
+"title": "Ideas from a Valheim code study, across every system"
+},
+{
+"slice": "360",
+"n": 360,
+"title": "Textures remade and capped at 512 px"
+},
+{
+"slice": "361",
+"n": 361,
+"title": "Low: a lean ground"
+},
+{
+"slice": "362",
+"n": 362,
+"title": "Old-CPU work: smaller forest steps, 30 Hz streaming, less garbage, a lower object ceiling"
+},
+{
+"slice": "363",
+"n": 363,
+"title": "The Tab portrait in firelight, turned a quarter"
+},
+{
+"slice": "364",
+"n": 364,
+"title": "Town reputation, slice 5: broken promises, forgiveness, penance"
+},
+{
+"slice": "365",
+"n": 365,
+"title": "Town reputation, slice 6: harming a town, and the law's rules"
+},
+{
+"slice": "366",
+"n": 366,
+"title": "Draw and grass distance cut on every preset"
+},
+{
+"slice": "367",
+"n": 367,
+"title": "Impostor grass past the far tufts"
+},
+{
+"slice": "368",
+"n": 368,
+"title": "Town reputation, slices 7-9: arrest, trial, the gaol and bounty hunters"
+},
+{
+"slice": "369",
+"n": 369,
+"title": "Town reputation, slice 10: fences, piracy and the Hero's gift"
 }
 ]
